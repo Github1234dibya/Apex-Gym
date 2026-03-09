@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="APEX Fitness Gym – Push Your Limits. Premium gym with state-of-the-art equipment, expert trainers, and results-driven programs." />
+  <title>APEX Fitness Gym – Push Your Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-home">
+
+  <!-- ═══════════ CINEMATIC OPENING OVERLAY ═══════════ -->
+  <div id="intro-overlay">
+    <div id="intro-panels">
+      <div class="panel panel-top"></div>
+      <div class="panel panel-bottom"></div>
+    </div>
+    <div id="intro-logo">
+      <span class="intro-logo-text">APEX</span>
+      <span class="intro-logo-sub">FITNESS GYM</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ NAVIGATION ═══════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">APEX <span>GYM</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="programs.html" class="nav-link">Programs</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="admin-only" style="display: none;"><a href="crm.html" class="nav-link nav-crm">⚙ APEX HQ</a></li>
+        <li><a href="#" class="nav-link nav-login"
+            onclick="event.preventDefault(); document.getElementById('login-modal').classList.add('show')">Sign In</a>
+        </li>
+      </ul>
+      <a href="pricing.html" class="nav-cta" id="nav-cta">Join Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="Gemini_Generated_Image_e1nyee1nyee1nyee.png" alt="APEX Gym Interior" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">EST. 2018 · PREMIUM FITNESS</div>
+      <h1 class="hero-title">
+        <span class="line">PUSH</span>
+        <span class="line accent">YOUR</span>
+        <span class="line">LIMITS</span>
+      </h1>
+      <p class="hero-desc">
+        Forge strength. Build discipline. Achieve the extraordinary.<br />
+        State-of-the-art equipment. World-class trainers. Zero excuses.
+      </p>
+      <div class="hero-btns">
+        <a href="programs.html" class="btn btn-primary">Explore Programs</a>
+        <a href="about.html" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Members</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">25+</span><span class="stat-label">Expert Trainers</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Programs</span></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ QUICK INTRO STRIP ═══════════ -->
+  <section class="strip section-dark">
+    <div class="container strip-inner">
+      <div class="strip-item" data-anim>
+        <span class="strip-icon">⚡</span>
+        <span class="strip-text">High-Energy Training</span>
+      </div>
+      <div class="strip-sep"></div>
+      <div class="strip-item" data-anim>
+        <span class="strip-icon">🏆</span>
+        <span class="strip-text">Proven Results</span>
+      </div>
+      <div class="strip-sep"></div>
+      <div class="strip-item" data-anim>
+        <span class="strip-icon">🔥</span>
+        <span class="strip-text">Expert Coaching</span>
+      </div>
+      <div class="strip-sep"></div>
+      <div class="strip-item" data-anim>
+        <span class="strip-icon">💪</span>
+        <span class="strip-text">Premium Equipment</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ HOME ABOUT TEASER ═══════════ -->
+  <section class="section home-about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap" data-anim="fade-left">
+          <img src="Gemini_Generated_Image_l2qhnhl2qhnhl2qh.png" alt="APEX Gym Facility" class="about-img" />
+          <div class="about-badge">
+            <span class="badge-num">7+</span>
+            <span class="badge-txt">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-content" data-anim="fade-right">
+          <div class="section-label">WHO WE ARE</div>
+          <h2 class="section-title">Where Champions <br /><em>Are Made</em></h2>
+          <p class="about-text">
+            APEX Fitness Gym was founded with a singular vision — to create a space where every individual can rise
+            above their limitations. Our facility blends premium equipment with expert coaching to deliver results that
+            last a lifetime.
+          </p>
+          <p class="about-text">
+            Whether you're taking your first step into fitness or training at an elite level, APEX is your arena.
+          </p>
+          <a href="about.html" class="btn btn-primary">Read Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROGRAMS TEASER ═══════════ -->
+  <section class="section section-dark home-programs">
+    <div class="container">
+      <div class="section-header" data-anim>
+        <div class="section-label">WHAT WE OFFER</div>
+        <h2 class="section-title">Train Like a <em>Champion</em></h2>
+        <p class="section-subtitle">Tailored programs for every fitness goal.</p>
+      </div>
+      <div class="bento-grid">
+        <!-- 01 · Strength -->
+        <div class="bento-card" style="--grad:linear-gradient(135deg,#1c1811 0%,#0a0805 100%);--glow:200,169,81;">
+          <div class="card-bg-grid"></div>
+          <div class="card-glow-blob" style="background:rgba(200,169,81,0.15);top:-50px;left:-50px;"></div>
+          <div class="card-shimmer"></div>
+          <div class="bc-inner">
+            <div class="bc-num">01</div>
+            <div class="bc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.4 14.4 9.6 9.6" />
+                <path
+                  d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z" />
+                <path d="m21.5 21.5-1.4-1.4" />
+                <path d="M3.9 3.9 2.5 2.5" />
+                <path
+                  d="M6.404 2.757a2 2 0 1 0-2.829 2.828l1.768-1.767a2 2 0 1 0 2.829 2.829L1.808 12.91a2 2 0 1 0-2.829-2.829l1.767-1.768a2 2 0 1 0-2.829-2.828z" />
+              </svg></div>
+            <h3>Strength & Powerlifting</h3>
+            <p>Build raw strength through progressive overload, compound lifts, and structured periodization.</p>
+          </div>
+        </div>
+
+        <!-- 02 · Functional — FEATURED -->
+        <div class="bento-card bento-featured"
+          style="--grad:linear-gradient(135deg,#1c1811 0%,#0a0805 100%);--glow:200,169,81;">
+          <div class="bento-pop-tag">Most Popular</div>
+          <div class="card-bg-grid"></div>
+          <div class="card-glow-blob" style="background:rgba(200,169,81,0.25);bottom:-50px;left:-50px;"></div>
+          <div class="card-shimmer"></div>
+          <div class="bc-inner">
+            <div class="bc-num">02</div>
+            <div class="bc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg></div>
+            <h3>Functional Training</h3>
+            <p>Real-world movement patterns, kettlebells, battle ropes, and explosive core stability work.</p>
+          </div>
+        </div>
+
+        <!-- 03 · HIIT -->
+        <div class="bento-card" style="--grad:linear-gradient(135deg,#1c1811 0%,#0a0805 100%);--glow:200,169,81;">
+          <div class="card-bg-grid"></div>
+          <div class="card-glow-blob" style="background:rgba(200,169,81,0.15);top:-50px;right:-50px;"></div>
+          <div class="card-shimmer"></div>
+          <div class="bc-inner">
+            <div class="bc-num">03</div>
+            <div class="bc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+              </svg></div>
+            <h3>HIIT & Cardio Burn</h3>
+            <p>High-intensity interval training to torch fat and boost cardiovascular endurance fast.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px;" data-anim>
+        <a href="programs.html" class="btn btn-ghost">View All Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CTA BANNER ═══════════ -->
+  <section id="cta-banner" class="section">
+    <div class="container cta-inner" data-anim>
+      <h2 class="cta-title">READY TO <em>TRANSFORM</em>?</h2>
+      <p class="cta-sub">Your first week is on us. No commitment needed.</p>
+      <a href="contact.html" class="btn btn-primary btn-xl">Claim Free Trial</a>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">APEX <span>GYM</span></div>
+      <p class="footer-copy">© 2024 APEX Fitness Gym. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin-login.html" style="color: var(--accent); font-weight: 500;">Admin Login</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════ LOGIN MODAL ═══════════ -->
+  <div class="login-modal" id="login-modal">
+    <div class="login-modal-overlay" onclick="document.getElementById('login-modal').classList.remove('show')"></div>
+    <div class="login-modal-content">
+      <button class="login-modal-close"
+        onclick="document.getElementById('login-modal').classList.remove('show')">✕</button>
+      <div class="login-modal-logo">APEX <span>GYM</span></div>
+      <h2>Member Access</h2>
+      <p>Sign in to manage your bookings and membership.</p>
+      <form class="login-modal-form" onsubmit="event.preventDefault(); alert('Member portal coming soon!')">
+        <div class="form-group">
+          <input type="email" class="form-input" placeholder="Email Address" required>
+        </div>
+        <div class="form-group" style="margin-bottom: 25px;">
+          <input type="password" class="form-input" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Sign In</button>
+      </form>
+      <div class="login-modal-footer">
+        Not a member? <a href="pricing.html">Join Now</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

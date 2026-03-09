@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="APEX Fitness Gym Pricing – Transparent membership plans for every goal. Basic, Pro, and Elite tiers with no hidden fees." />
+    <title>Pricing – APEX Fitness Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-inner">
+
+    <!-- ═══════════ NAVIGATION ═══════════ -->
+    <nav id="navbar" class="scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">APEX <span>GYM</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="admin-only" style="display: none;"><a href="crm.html" class="nav-link nav-crm">⚙ APEX HQ</a>
+                </li>
+                <li><a href="#" class="nav-link nav-login"
+                        onclick="event.preventDefault(); document.getElementById('login-modal').classList.add('show')">Sign
+                        In</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Join Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════ PAGE HERO ═══════════ -->
+    <header class="page-hero">
+        <div class="page-hero-bg">
+            <img src="Gemini_Generated_Image_e1nyee1nyee1nyee.png" alt="APEX Gym" class="page-hero-img" />
+            <div class="page-hero-overlay"></div>
+        </div>
+        <div class="page-hero-content container">
+            <div class="breadcrumb"><a href="index.html">Home</a> / Pricing</div>
+            <h1 class="page-hero-title">Choose Your <em>Plan</em></h1>
+            <p class="page-hero-sub">Transparent pricing. No hidden fees. Cancel anytime.</p>
+        </div>
+    </header>
+
+    <!-- ═══════════ PRICING ═══════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header" data-anim>
+                <div class="section-label">MEMBERSHIP</div>
+                <h2 class="section-title">Find Your <em>Perfect Plan</em></h2>
+                <p class="section-subtitle">Every plan includes full access to our facility and community.</p>
+            </div>
+            <div class="pricing-grid" data-anim>
+                <div class="pricing-card">
+                    <div class="pricing-tier">BASIC</div>
+                    <div class="pricing-price"><span class="currency">₹</span>1,500<span class="per">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ Gym Floor Access (6am–10pm)</li>
+                        <li>✓ Locker Room & Showers</li>
+                        <li>✓ 2 Group Classes/Week</li>
+                        <li>✓ Initial Fitness Assessment</li>
+                        <li>✓ Member App Access</li>
+                        <li class="unavail">✗ Personal Training Sessions</li>
+                        <li class="unavail">✗ Nutrition Guidance</li>
+                        <li class="unavail">✗ Priority Booking</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-ghost w-full">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-popular">BEST VALUE</div>
+                    <div class="pricing-tier">PRO</div>
+                    <div class="pricing-price"><span class="currency">₹</span>3,000<span class="per">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited Gym Access</li>
+                        <li>✓ All Group Classes Included</li>
+                        <li>✓ 2 Personal Training Sessions/Month</li>
+                        <li>✓ Personalised Nutrition Plan</li>
+                        <li>✓ Monthly Body Composition Analysis</li>
+                        <li>✓ Member App + Class Booking</li>
+                        <li class="unavail">✗ Priority Class Booking</li>
+                        <li class="unavail">✗ Exclusive Member Lounge</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary w-full">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-tier">ELITE</div>
+                    <div class="pricing-price"><span class="currency">₹</span>5,000<span class="per">/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>✓ 24/7 Gym Access</li>
+                        <li>✓ All Group Classes Included</li>
+                        <li>✓ Weekly Personal Training Sessions</li>
+                        <li>✓ Custom Meal Plans + Check-ins</li>
+                        <li>✓ Priority Class Booking</li>
+                        <li>✓ Exclusive Member Lounge Access</li>
+                        <li>✓ Guest Passes (2/month)</li>
+                        <li>✓ Quarterly Physique Assessment</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-ghost w-full">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ COMPARE TABLE ═══════════ -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header" data-anim>
+                <div class="section-label">COMPARE</div>
+                <h2 class="section-title">Plan <em>Comparison</em></h2>
+            </div>
+            <div class="compare-wrap" data-anim>
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Basic</th>
+                            <th class="highlight">Pro</th>
+                            <th>Elite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Gym Access Hours</td>
+                            <td>6am–10pm</td>
+                            <td class="highlight">6am–10pm</td>
+                            <td>24/7</td>
+                        </tr>
+                        <tr>
+                            <td>Group Classes</td>
+                            <td>2/week</td>
+                            <td class="highlight">Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Personal Training</td>
+                            <td>—</td>
+                            <td class="highlight">2/month</td>
+                            <td>Weekly</td>
+                        </tr>
+                        <tr>
+                            <td>Nutrition Guidance</td>
+                            <td>—</td>
+                            <td class="highlight">Plan Included</td>
+                            <td>Custom + Check-ins</td>
+                        </tr>
+                        <tr>
+                            <td>Body Composition</td>
+                            <td>—</td>
+                            <td class="highlight">Monthly</td>
+                            <td>Quarterly</td>
+                        </tr>
+                        <tr>
+                            <td>Priority Booking</td>
+                            <td>—</td>
+                            <td class="highlight">—</td>
+                            <td>✓</td>
+                        </tr>
+                        <tr>
+                            <td>Member Lounge</td>
+                            <td>—</td>
+                            <td class="highlight">—</td>
+                            <td>✓</td>
+                        </tr>
+                        <tr>
+                            <td>Guest Passes</td>
+                            <td>—</td>
+                            <td class="highlight">—</td>
+                            <td>2/month</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ FAQ ═══════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header" data-anim>
+                <div class="section-label">FAQ</div>
+                <h2 class="section-title">Common <em>Questions</em></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-anim>
+                    <div class="faq-q">Can I cancel anytime?</div>
+                    <div class="faq-a">Yes. All memberships are month-to-month with no lock-in contracts. Cancel anytime
+                        with 30 days notice.</div>
+                </div>
+                <div class="faq-item" data-anim>
+                    <div class="faq-q">Is there a joining fee?</div>
+                    <div class="faq-a">No joining fee for the first month when you sign up through our website. Standard
+                        joining fee of ₹1,000 applies after.</div>
+                </div>
+                <div class="faq-item" data-anim>
+                    <div class="faq-q">Can I upgrade my plan later?</div>
+                    <div class="faq-a">Absolutely. You can upgrade or downgrade your plan at any time from within your
+                        member app or by speaking to front desk.</div>
+                </div>
+                <div class="faq-item" data-anim>
+                    <div class="faq-q">Do you offer student or corporate discounts?</div>
+                    <div class="faq-a">Yes — 15% discount available for students and corporate group plans for 5+
+                        employees. Contact us to arrange.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ CTA ═══════════ -->
+    <section id="cta-banner" class="section section-dark">
+        <div class="container cta-inner" data-anim>
+            <h2 class="cta-title">START WITH A <em>FREE WEEK</em></h2>
+            <p class="cta-sub">Try APEX for 7 days, completely free. No card required.</p>
+            <a href="contact.html" class="btn btn-primary btn-xl">Claim Free Trial</a>
+        </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer id="footer">
+        <div class="container footer-inner">
+            <div class="footer-logo">APEX <span>GYM</span></div>
+            <p class="footer-copy">© 2024 APEX Fitness Gym. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="programs.html">Programs</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="admin-login.html" style="color: var(--accent); font-weight: 500;">Admin Login</a>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- ═══════════ LOGIN MODAL ═══════════ -->
+    <div class="login-modal" id="login-modal">
+        <div class="login-modal-overlay" onclick="document.getElementById('login-modal').classList.remove('show')">
+        </div>
+        <div class="login-modal-content">
+            <button class="login-modal-close"
+                onclick="document.getElementById('login-modal').classList.remove('show')">✕</button>
+            <div class="login-modal-logo">APEX <span>GYM</span></div>
+            <h2>Member Access</h2>
+            <p>Sign in to manage your bookings and membership.</p>
+            <form class="login-modal-form" onsubmit="event.preventDefault(); alert('Member portal coming soon!')">
+                <div class="form-group">
+                    <input type="email" class="form-input" placeholder="Email Address" required>
+                </div>
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <input type="password" class="form-input" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Sign
+                    In</button>
+            </form>
+            <div class="login-modal-footer">
+                Not a member? <a href="pricing.html">Join Now</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

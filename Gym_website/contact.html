@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Contact APEX Fitness Gym – Get in touch to start your fitness journey, book a consultation or claim your free trial week." />
+    <title>Contact – APEX Fitness Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="page-inner">
+
+    <!-- ═══════════ NAVIGATION ═══════════ -->
+    <nav id="navbar" class="scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">APEX <span>GYM</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li class="admin-only" style="display: none;"><a href="crm.html" class="nav-link nav-crm">⚙ APEX HQ</a>
+                </li>
+                <li><a href="#" class="nav-link nav-login"
+                        onclick="event.preventDefault(); document.getElementById('login-modal').classList.add('show')">Sign
+                        In</a></li>
+            </ul>
+            <a href="contact.html" class="nav-cta">Join Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════ PAGE HERO ═══════════ -->
+    <header class="page-hero">
+        <div class="page-hero-bg">
+            <img src="Gemini_Generated_Image_e1nyee1nyee1nyee.png" alt="APEX Gym" class="page-hero-img" />
+            <div class="page-hero-overlay"></div>
+        </div>
+        <div class="page-hero-content container">
+            <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+            <h1 class="page-hero-title">Get In <em>Touch</em></h1>
+            <p class="page-hero-sub">We'd love to hear from you. Let's start your journey together.</p>
+        </div>
+    </header>
+
+    <!-- ═══════════ CONTACT MAIN ═══════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-anim="fade-left">
+                    <div class="section-label">FIND US</div>
+                    <h2 class="section-title" style="margin-bottom:40px;">Let's <em>Connect</em></h2>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Location</strong>
+                            <span>123 Iron Ave, Fitness District<br />New York, NY 10001</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <span>+1 (800) APEX-GYM<br />+1 (800) 273-9496</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <span>hello@apexfitnessgym.com<br />memberships@apexfitnessgym.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <strong>Opening Hours</strong>
+                            <span>Monday – Friday: 5:00am – 11:00pm<br />Saturday: 6:00am – 10:00pm<br />Sunday: 7:00am
+                                – 9:00pm</span>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                        <a href="#" class="social-link" aria-label="Twitter">TW</a>
+                        <a href="#" class="social-link" aria-label="YouTube">YT</a>
+                        <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                    </div>
+                </div>
+
+                <div data-anim="fade-right">
+                    <div class="form-card">
+                        <h3 class="form-title">Send Us a Message</h3>
+                        <p class="form-sub">Fill in the form and we'll get back to you within 24 hours.</p>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" name="name" id="name" placeholder="John Doe" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" name="email" id="email" placeholder="john@example.com"
+                                        required />
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" name="phone" id="phone" placeholder="+1 (000) 000-0000" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="interest">I'm interested in</label>
+                                    <select name="interest" id="interest">
+                                        <option value="" disabled selected>Select a program</option>
+                                        <option>Strength & Powerlifting</option>
+                                        <option>HIIT & Cardio Burn</option>
+                                        <option>Functional Training</option>
+                                        <option>Mobility & Recovery</option>
+                                        <option>Personal Training</option>
+                                        <option>Group Classes</option>
+                                        <option>General Membership</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="goal">Your Fitness Goal</label>
+                                <input type="text" name="goal" id="goal"
+                                    placeholder="e.g. Lose 10kg, Build muscle, Train for a marathon..." />
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea name="message" id="message" rows="4"
+                                    placeholder="Tell us a bit about yourself and how we can help..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full" id="form-submit">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ MAP PLACEHOLDER ═══════════ -->
+    <section class="section section-dark map-section">
+        <div class="container">
+            <div class="map-inner" data-anim>
+                <div class="map-placeholder">
+                    <span class="map-pin">📍</span>
+                    <p>123 Iron Ave, Fitness District, New York</p>
+                    <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-ghost"
+                        style="margin-top:16px;">Open in Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer id="footer">
+        <div class="container footer-inner">
+            <div class="footer-logo">APEX <span>GYM</span></div>
+            <p class="footer-copy">© 2024 APEX Fitness Gym. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="programs.html">Programs</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="admin-login.html" style="color: var(--accent); font-weight: 500;">Admin Login</a>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- ═══════════ LOGIN MODAL ═══════════ -->
+    <div class="login-modal" id="login-modal">
+        <div class="login-modal-overlay" onclick="document.getElementById('login-modal').classList.remove('show')">
+        </div>
+        <div class="login-modal-content">
+            <button class="login-modal-close"
+                onclick="document.getElementById('login-modal').classList.remove('show')">✕</button>
+            <div class="login-modal-logo">APEX <span>GYM</span></div>
+            <h2>Member Access</h2>
+            <p>Sign in to manage your bookings and membership.</p>
+            <form class="login-modal-form" onsubmit="event.preventDefault(); alert('Member portal coming soon!')">
+                <div class="form-group">
+                    <input type="email" class="form-input" placeholder="Email Address" required>
+                </div>
+                <div class="form-group" style="margin-bottom: 25px;">
+                    <input type="password" class="form-input" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Sign
+                    In</button>
+            </form>
+            <div class="login-modal-footer">
+                Not a member? <a href="pricing.html">Join Now</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

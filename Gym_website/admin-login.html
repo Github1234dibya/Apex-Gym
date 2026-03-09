@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX HQ — Admin Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .admin-login-wrapper {
+            width: 100%;
+            max-width: 440px;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .admin-login-card {
+            background: var(--dark-mat);
+            border: 1px solid rgba(200, 169, 81, 0.15);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), inset 0 0 40px rgba(255, 255, 255, 0.02);
+            text-align: center;
+        }
+
+        .login-logo {
+            font-family: var(--font-display);
+            font-size: 32px;
+            letter-spacing: 0.1em;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .login-logo span {
+            color: var(--accent);
+        }
+
+        .login-subtitle {
+            font-family: var(--font-heading);
+            font-size: 14px;
+            letter-spacing: 0.15em;
+            color: var(--grey-light);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-family: var(--font-body);
+            font-size: 12px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 8px;
+            letter-spacing: 0.05em;
+        }
+
+        .form-input {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            padding: 12px 16px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            background: rgba(0, 0, 0, 0.8);
+            box-shadow: 0 0 0 3px rgba(200, 169, 81, 0.1);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            margin-top: 10px;
+            font-size: 15px;
+            letter-spacing: 0.1em;
+            justify-content: center;
+        }
+
+        .error-msg {
+            color: #ff4a4a;
+            font-family: var(--font-body);
+            font-size: 13px;
+            margin-top: 15px;
+            min-height: 20px;
+            display: block;
+            opacity: 0;
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .error-msg.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        #bg-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+            opacity: 0.15;
+            z-index: 1;
+            pointer-events: none;
+            filter: grayscale(100%) contrast(1.2);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 25px;
+            font-family: var(--font-body);
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+
+    <img src="Gemini_Generated_Image_e1nyee1nyee1nyee.png" id="bg-video">
+
+    <div class="admin-login-wrapper">
+        <div class="admin-login-card">
+            <div class="login-logo">APEX <span>HQ</span></div>
+            <div class="login-subtitle">Admin Portal Setup</div>
+
+            <div
+                style="background: rgba(255,255,255,0.05); padding: 15px; border-radius: 8px; margin-bottom: 25px; text-align: left; font-size: 13px; color: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.1);">
+                <div style="margin-bottom: 5px;"><strong style="color: var(--accent);">Demo Credentials:</strong></div>
+                <div>Email: <span style="color: #fff;">lity2345@gmail.com</span></div>
+                <div>Password: <span style="color: #fff;">Dibya21@</span></div>
+            </div>
+
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label class="form-label" for="admin-email">EMAIL ADDRESS</label>
+                    <input type="email" id="admin-email" class="form-input" placeholder="admin@apex.com" required
+                        autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="admin-password">PASSWORD</label>
+                    <input type="password" id="admin-password" class="form-input" placeholder="••••••••" required
+                        autocomplete="current-password">
+                </div>
+
+                <div class="error-msg" id="login-error">Invalid credentials. Access denied.</div>
+
+                <button type="submit" class="btn btn-primary login-btn">Secure Login</button>
+            </form>
+
+            <a href="index.html" class="back-link">← Return to Main Site</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('admin-login-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const email = document.getElementById('admin-email').value;
+            const pass = document.getElementById('admin-password').value;
+            const errorMsg = document.getElementById('login-error');
+            const btn = document.querySelector('.login-btn');
+
+            // Hardcoded user request credentials
+            if (email === 'lity2345@gmail.com' && pass === 'Dibya21@') {
+                errorMsg.classList.remove('visible');
+                btn.textContent = 'Authenticating...';
+
+                setTimeout(() => {
+                    localStorage.setItem('adminLoggedIn', 'true');
+                    window.location.href = 'crm.html';
+                }, 800);
+            } else {
+                errorMsg.classList.add('visible');
+                // Shake effect on error
+                const card = document.querySelector('.admin-login-card');
+                card.style.transform = 'translateX(-10px)';
+                setTimeout(() => card.style.transform = 'translateX(10px)', 50);
+                setTimeout(() => card.style.transform = 'translateX(-10px)', 100);
+                setTimeout(() => card.style.transform = 'translateX(10px)', 150);
+                setTimeout(() => card.style.transform = 'translateX(0)', 200);
+            }
+        });
+
+        // Redirect if already logged in
+        window.addEventListener('DOMContentLoaded', () => {
+            if (localStorage.getItem('adminLoggedIn') === 'true') {
+                window.location.href = 'crm.html';
+            }
+        });
+    </script>
+</body>
+
+</html>
